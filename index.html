@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soluciones digitales innovadoras para empresas modernas. Transforma tu negocio con StartupPro.">
+    <title>StartupPro - Transforma Tu Negocio Digitalmente</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" role="navigation" aria-label="Navegación principal">
+        <div class="container">
+            <a href="#inicio" class="logo" aria-label="StartupPro - Inicio">
+                <i class="fas fa-rocket"></i>
+                <span>StartupPro</span>
+            </a>
+            
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="#inicio" role="menuitem" class="nav-link active">Inicio</a></li>
+                <li role="none"><a href="#features" role="menuitem" class="nav-link">Características</a></li>
+                <li role="none"><a href="#galeria" role="menuitem" class="nav-link">Galería</a></li>
+                <li role="none"><a href="#contacto" role="menuitem" class="nav-link">Contacto</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="btn btn-outline" aria-label="Iniciar sesión">Iniciar Sesión</button>
+                <button class="menu-toggle" aria-label="Menú de navegación" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- UPDS corner badges: logo en izquierda, nombre en derecha -->
+    <div class="corner-badge left" aria-hidden="false">
+        <div class="upds-badge" title="UPDS">UPDS</div>
+    </div>
+
+    <div class="corner-badge right" aria-hidden="false">
+        <div class="student-container">
+            <div class="student-name">Maycol R. Quispe C.</div>
+            <button class="student-toggle" aria-expanded="false" aria-label="Mostrar datos del estudiante">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="student-info" role="region" aria-hidden="true">
+                <p><strong>Nombre:</strong> Maycol R. Quispe C.</p>
+                <p><strong>Carrera:</strong> Ing. Sistemas</p>
+                <p><strong>Matrícula:</strong> [N° Matrícula]</p>
+                <p><strong>Email:</strong> robinquispe111@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="container">
+            <div class="hero-content">
+                <h1 id="hero-title" class="hero-title">
+                    <span class="highlight">Transforma</span> Tu Negocio Digitalmente
+                </h1>
+                <p class="hero-subtitle">
+                    Soluciones digitales innovadoras diseñadas para escalar empresas modernas y aumentar su productividad.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" aria-label="Comenzar prueba gratuita">
+                        <span>Comenzar Gratis</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary btn-lg" aria-label="Ver demo en video">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Ver Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="2500">0</span>
+                        <span class="stat-label">Clientes Satisfechos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="99.9">0</span>
+                        <span class="stat-label">% Uptime</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="24">0</span>
+                        <span class="stat-label">/7 Soporte</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <div class="floating-element el-1">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="floating-element el-2">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="floating-element el-3">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features" aria-labelledby="features-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="features-title" class="section-title">Potencia Tu Negocio</h2>
+                <p class="section-subtitle">Descubre todas las características diseñadas para optimizar tus operaciones</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">Ultra Rápido</h3>
+                    <p class="feature-description">Rendimiento optimizado con tiempos de carga inferiores a 0.5 segundos.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre velocidad">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Seguridad Enterprise</h3>
+                    <p class="feature-description">Cifrado de nivel bancario y protección de datos certificada.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre seguridad">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">100% Responsive</h3>
+                    <p class="feature-description">Experiencia perfecta en cualquier dispositivo y tamaño de pantalla.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre diseño responsive">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="feature-title">Diseño Moderno</h3>
+                    <p class="feature-description">Interfaces elegantes basadas en las últimas tendencias de UX/UI.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre diseño">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="feature-title">Altamente Personalizable</h3>
+                    <p class="feature-description">Adapta cada aspecto a tus necesidades específicas y branding.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre personalización">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">Soporte 24/7</h3>
+                    <p class="feature-description">Equipo de expertos disponible en todo momento para ayudarte.</p>
+                    <a href="#" class="feature-link" aria-label="Más información sobre soporte">
+                        Saber más <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="gallery-title" class="section-title">Nuestros Proyectos</h2>
+                <p class="section-subtitle">Descubre cómo hemos transformado empresas similares a la tuya</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" 
+                             alt="Dashboard analítico con gráficos de crecimiento empresarial" 
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Dashboard Analytics</h3>
+                            <p>Panel de control para seguimiento de KPIs en tiempo real</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="50">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop" 
+                             alt="Aplicación móvil de comercio electrónico con interfaz moderna" 
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>E-commerce App</h3>
+                            <p>Solución móvil para ventas online con aumento del 40% en conversiones</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop" 
+                             alt="Plataforma de colaboración empresarial en equipo" 
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Team Collaboration</h3>
+                            <p>Plataforma para mejorar la productividad y comunicación del equipo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&h=600&fit=crop" 
+                             alt="Sistema de gestión de relaciones con clientes CRM" 
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>CRM System</h3>
+                            <p>Gestión de clientes automatizada con seguimiento de leads inteligente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact" aria-labelledby="contact-title">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <h2 id="contact-title" class="section-title">¿Listo para Transformar Tu Empresa?</h2>
+                    <p class="contact-subtitle">Contáctanos y recibe una consultoría gratuita de 30 minutos con nuestros expertos.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contacto@startuppro.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Oficina</h4>
+                                <p>Av. Innovación 123, Tech City</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Síguenos en Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Síguenos en LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="tucorreo@empresa.com" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Empresa</label>
+                            <input type="text" id="company" name="company" placeholder="Nombre de tu empresa">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">Acepto la política de privacidad y recibir información relevante</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Enviar Mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <p>¡Mensaje enviado con éxito! Te contactaremos en menos de 24 horas.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#inicio" class="logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>StartupPro</span>
+                    </a>
+                    <p>Soluciones digitales innovadoras para empresas modernas.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Producto</h4>
+                        <ul>
+                            <li><a href="#">Características</a></li>
+                            <li><a href="#">Precios</a></li>
+                            <li><a href="#">Casos de Éxito</a></li>
+                            <li><a href="#">Actualizaciones</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Empresa</h4>
+                        <ul>
+                            <li><a href="#">Sobre Nosotros</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Carreras</a></li>
+                            <li><a href="#">Socios</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Soporte</h4>
+                        <ul>
+                            <li><a href="#">Centro de Ayuda</a></li>
+                            <li><a href="#">Documentación</a></li>
+                            <li><a href="#">API</a></li>
+                            <li><a href="#">Estado</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacidad</a></li>
+                            <li><a href="#">Términos</a></li>
+                            <li><a href="#">Seguridad</a></li>
+                            <li><a href="#">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 StartupPro. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+        
+        <button class="back-to-top" aria-label="Volver al inicio">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
